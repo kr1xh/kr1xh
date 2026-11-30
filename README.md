@@ -62,7 +62,7 @@ Live snapshot of open pull requests in upstream repos (auto-refreshed).
 
 ## Projects
 
-- **[gpt-from-scratch](https://github.com/kr1xh/gpt-from-scratch)**: an autograd engine and a modern GPT written from scratch in NumPy, checked against PyTorch to float rounding, with ten measured studies on a laptop CPU. A Llama-style block beats GPT-2's by 0.27 bits per character. Muon beats AdamW by 0.20 bits and groks modular addition 3–8× sooner. An n-gram draft makes speculative decoding 2.2–2.6× faster. The int8 model runs in the browser. [Live](https://kr1xh.github.io/gpt-from-scratch/)
+- **[gpt-from-scratch](https://github.com/kr1xh/gpt-from-scratch)**: an autograd engine and a modern GPT written from scratch in NumPy, checked against PyTorch to float rounding, with ten measured studies on a laptop CPU. A Llama-style block beats GPT-2's by 0.27 bits per character. Muon beats AdamW by 0.20 bits and groks modular addition 3–8× sooner. An n-gram draft makes speculative decoding 2.2–2.6× faster. The int8 model runs in the browser. Built from [18 papers (2017–2026)](https://github.com/kr1xh/gpt-from-scratch#papers-behind-it), with each paper's claim re-measured here. Grokfast and induction heads didn't hold up at this size. [Live](https://kr1xh.github.io/gpt-from-scratch/)
 - **[keystroke-acoustics](https://github.com/kr1xh/keystroke-acoustics)**: replicating an acoustic keyboard side-channel attack, which key was pressed from the sound alone (mel-spectrograms and a CNN). In progress.
 - **[insta-second-brain](https://github.com/kr1xh/insta-second-brain)**: turns saved Instagram folders into a searchable Obsidian second brain, with local reel analysis (OCR and Whisper).
 
