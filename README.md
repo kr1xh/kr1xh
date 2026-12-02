@@ -5,7 +5,7 @@
 
 ML from first principles · open-source contributor
 
-[GitHub](https://github.com/kr1xh) · [gpt-from-scratch demo](https://kr1xh.github.io/gpt-from-scratch/) · [Report](https://github.com/kr1xh/gpt-from-scratch/blob/main/REPORT.md)
+[GitHub](https://github.com/kr1xh) · [LinkedIn](https://www.linkedin.com/in/kr1xh/) · [Leetcode](https://leetcode.com/u/6EAupwFmnc/)
 
 </div>
 
