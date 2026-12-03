@@ -26,6 +26,7 @@ I learn machine learning by building it: an autograd engine, a GPT, its optimize
 | [Kubeflow Notebooks](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Akubeflow/notebooks) | 1 merged | Reconciliation guards in the Workspace controller's state derivation.<br><sub>Latest: <a href="https://github.com/kubeflow/notebooks/pull/1380">#1380</a> — fix: add reconciliation guards to Workspace state derivation</sub> |
 | [Rekin226/Agronaut](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3ARekin226/Agronaut) | 1 merged | A headless CLI for the design and optimisation engine.<br><sub>Latest: <a href="https://github.com/Rekin226/Agronaut/pull/93">#93</a> — Add headless CLI for Design and Optimize</sub> |
 | [sktime / skpro](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Asktime/skpro) | 4 open | Property tests that check every distribution's moments against its own samples.<br><sub>Open: <a href="https://github.com/sktime/skpro/pull/1298">#1298</a> — [ENH] var vs sample consistency test in `TestAllDistributions`</sub> |
+| [kubeflow/internal-acls](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Akubeflow/internal-acls) | 1 open | Membership request for kr1xh<br><sub>Open: <a href="https://github.com/kubeflow/internal-acls/pull/994">#994</a> — Membership request for kr1xh</sub> |
 | [SHAP](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Ashap/shap) | 1 open | Polars input for dependence plots through narwhals.<br><sub>Open: <a href="https://github.com/shap/shap/pull/5302">#5302</a> — ENH: Migrate dependence plots to narwhals for Polars input</sub> |
 | [sktime / skbase](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Asktime/skbase) | 1 open | A tag and config cache that handed out shared mutable values.<br><sub>Open: <a href="https://github.com/sktime/skbase/pull/623">#623</a> — [BUG] return copies of mutable tag and config values from the class flag cache</sub> |
 <!--UPSTREAM:END-->
@@ -35,6 +36,7 @@ I learn machine learning by building it: an autograd engine, a GPT, its optimize
 Live snapshot of open pull requests in upstream repos (auto-refreshed).
 
 <!--OPENPRS:START-->
+- [kubeflow/internal-acls#994](https://github.com/kubeflow/internal-acls/pull/994) — Membership request for kr1xh
 - [sktime/skpro#1298](https://github.com/sktime/skpro/pull/1298) — [ENH] var vs sample consistency test in `TestAllDistributions`
 - [kubeflow/pipelines#16110](https://github.com/kubeflow/pipelines/pull/16110) — fix(sdk): pass the inner loop item to dsl.If in nested field loops. Fixes #15997
 - [sktime/skpro#1296](https://github.com/sktime/skpro/pull/1296) — [BUG] `energy` is infinite where the mean is not finite
@@ -83,5 +85,5 @@ Python · NumPy · PyTorch · C++ · Go · JavaScript · Kubernetes · pytest ·
 ---
 
 <!--FOOTER:START-->
-<sub>Auto-updated 2026-12-02 04:39 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
+<sub>Auto-updated 2026-12-03 05:13 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
 <!--FOOTER:END-->
