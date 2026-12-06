@@ -10,7 +10,7 @@ ML from first principles · open-source contributor
 </div>
 
 <!--SUMMARY:START-->
-Correctness work in scientific and ML infrastructure: data I/O and numerics in C++, failure handling in ML pipeline backends, and property tests that catch silent errors. **13 merged upstream PRs** across 6 projects, plus **14 issues filed** upstream.
+Correctness work in scientific and ML infrastructure: data I/O and numerics in C++, failure handling in ML pipeline backends, and property tests that catch silent errors. **14 merged upstream PRs** across 6 projects, plus **14 issues filed** upstream.
 <!--SUMMARY:END-->
 
 I learn machine learning by building it: an autograd engine, a GPT, its optimizers and its inference tricks, each measured on a laptop CPU. Upstream, I fix bugs in CERN's ROOT, Kubeflow and the sktime ecosystem, each starting from a test that fails before the fix.
@@ -20,7 +20,7 @@ I learn machine learning by building it: an autograd engine, a GPT, its optimize
 <!--UPSTREAM:START-->
 | Project | PRs | Focus |
 | --- | --- | --- |
-| [Kubeflow Pipelines](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Akubeflow/pipelines) | 5 merged · 3 open | Backend reliability: retry budgets for runtime RPCs, replay-safe artifact writes, run cancellation and MLflow sync.<br><sub>Latest: <a href="https://github.com/kubeflow/pipelines/pull/16110">#16110</a> — fix(sdk): pass the inner loop item to dsl.If in nested field loops. Fixes #15997</sub> |
+| [Kubeflow Pipelines](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Akubeflow/pipelines) | 6 merged · 2 open | Backend reliability: retry budgets for runtime RPCs, replay-safe artifact writes, run cancellation and MLflow sync.<br><sub>Latest: <a href="https://github.com/kubeflow/pipelines/pull/14662">#14662</a> — feat(api): make runtime artifact writes replay-safe. Part of #14423</sub> |
 | [ROOT (CERN)](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Aroot-project/root) | 3 merged | I/O correctness in TTree and RNTuple, and integer arithmetic in TMath.<br><sub>Latest: <a href="https://github.com/root-project/root/pull/24183">#24183</a> — [tree] Use the counter of the same object for variable-size arrays</sub> |
 | [Mher-DeLight/cpersist](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3AMher-DeLight/cpersist) | 2 merged | Save-file format and API design in a C++ persistence library.<br><sub>Latest: <a href="https://github.com/Mher-DeLight/cpersist/pull/10">#10</a> — Add magic header to save files</sub> |
 | [kubeflow/internal-acls](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Akubeflow/internal-acls) | 1 merged | Membership request for kr1xh<br><sub>Latest: <a href="https://github.com/kubeflow/internal-acls/pull/994">#994</a> — Membership request for kr1xh</sub> |
@@ -46,7 +46,6 @@ Live snapshot of open pull requests in upstream repos (auto-refreshed).
 - [sktime/skpro#1242](https://github.com/sktime/skpro/pull/1242) — [ENH] mean vs sample-mean consistency test to `TestAllDistributions`
 - [sktime/skbase#623](https://github.com/sktime/skbase/pull/623) — [BUG] return copies of mutable tag and config values from the class flag cache
 - [shap/shap#5302](https://github.com/shap/shap/pull/5302) — ENH: Migrate dependence plots to narwhals for Polars input
-- [kubeflow/pipelines#14662](https://github.com/kubeflow/pipelines/pull/14662) — feat(api): make runtime artifact writes replay-safe. Part of #14423
 <!--OPENPRS:END-->
 
 ## Issues filed
@@ -87,5 +86,5 @@ Python · NumPy · PyTorch · C++ · Go · JavaScript · Kubernetes · pytest ·
 ---
 
 <!--FOOTER:START-->
-<sub>Auto-updated 2026-12-05 14:28 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
+<sub>Auto-updated 2026-12-06 04:00 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
 <!--FOOTER:END-->
