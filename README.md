@@ -22,11 +22,14 @@ I learn machine learning by building it: an autograd engine, a GPT, its optimize
 | --- | --- | --- |
 | [Kubeflow Pipelines](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Akubeflow/pipelines) | 6 merged · 2 open | Backend reliability: retry budgets for runtime RPCs, replay-safe artifact writes, run cancellation and MLflow sync.<br><sub>Latest: <a href="https://github.com/kubeflow/pipelines/pull/14662">#14662</a> — feat(api): make runtime artifact writes replay-safe. Part of #14423</sub> |
 | [ROOT (CERN)](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Aroot-project/root) | 3 merged | I/O correctness in TTree and RNTuple, and integer arithmetic in TMath.<br><sub>Latest: <a href="https://github.com/root-project/root/pull/24183">#24183</a> — [tree] Use the counter of the same object for variable-size arrays</sub> |
+| [Mher-DeLight/cpersist](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3AMher-DeLight/cpersist) | 2 merged | Save-file format and API design in a C++ persistence library.<br><sub>Latest: <a href="https://github.com/Mher-DeLight/cpersist/pull/10">#10</a> — Add magic header to save files</sub> |
 | [kubeflow/internal-acls](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Akubeflow/internal-acls) | 1 merged | Membership request for kr1xh<br><sub>Latest: <a href="https://github.com/kubeflow/internal-acls/pull/994">#994</a> — Membership request for kr1xh</sub> |
 | [Kubeflow Notebooks](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Akubeflow/notebooks) | 1 merged | Reconciliation guards in the Workspace controller's state derivation.<br><sub>Latest: <a href="https://github.com/kubeflow/notebooks/pull/1380">#1380</a> — fix: add reconciliation guards to Workspace state derivation</sub> |
+| [Rekin226/Agronaut](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3ARekin226/Agronaut) | 1 merged | A headless CLI for the design and optimisation engine.<br><sub>Latest: <a href="https://github.com/Rekin226/Agronaut/pull/93">#93</a> — Add headless CLI for Design and Optimize</sub> |
 | [sktime / skpro](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Asktime/skpro) | 4 open | Property tests that check every distribution's moments against its own samples.<br><sub>Open: <a href="https://github.com/sktime/skpro/pull/1298">#1298</a> — [ENH] var vs sample consistency test in `TestAllDistributions`</sub> |
 | [SHAP](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Ashap/shap) | 1 open | Polars input for dependence plots through narwhals.<br><sub>Open: <a href="https://github.com/shap/shap/pull/5302">#5302</a> — ENH: Migrate dependence plots to narwhals for Polars input</sub> |
 | [sktime / skbase](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Asktime/skbase) | 1 open | A tag and config cache that handed out shared mutable values.<br><sub>Open: <a href="https://github.com/sktime/skbase/pull/623">#623</a> — [BUG] return copies of mutable tag and config values from the class flag cache</sub> |
+| [sktime/sktime](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Asktime/sktime) | 1 open | [ENH] golden output tests for `TiRex2Forecaster`<br><sub>Open: <a href="https://github.com/sktime/sktime/pull/12109">#12109</a> — [ENH] golden output tests for `TiRex2Forecaster`</sub> |
 | [sktime/sktime-mcp](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Asktime/sktime-mcp) | 1 open | fix: resolve file:// URIs with a drive letter on Windows<br><sub>Open: <a href="https://github.com/sktime/sktime-mcp/pull/599">#599</a> — fix: resolve file:// URIs with a drive letter on Windows</sub> |
 <!--UPSTREAM:END-->
 
@@ -35,6 +38,7 @@ I learn machine learning by building it: an autograd engine, a GPT, its optimize
 Live snapshot of open pull requests in upstream repos (auto-refreshed).
 
 <!--OPENPRS:START-->
+- [sktime/sktime#12109](https://github.com/sktime/sktime/pull/12109) — [ENH] golden output tests for `TiRex2Forecaster`
 - [sktime/sktime-mcp#599](https://github.com/sktime/sktime-mcp/pull/599) — fix: resolve file:// URIs with a drive letter on Windows
 - [kubeflow/pipelines#16138](https://github.com/kubeflow/pipelines/pull/16138) — test(backend): add runtime API disruption coverage for the runtime client. Fixes #16114
 - [kubeflow/pipelines#16136](https://github.com/kubeflow/pipelines/pull/16136) — fix(backend): leave plugin parents open when a created run is not stored. Fixes #16111
@@ -84,5 +88,5 @@ Python · NumPy · PyTorch · C++ · Go · JavaScript · Kubernetes · pytest ·
 ---
 
 <!--FOOTER:START-->
-<sub>Auto-updated 2026-12-06 04:00 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
+<sub>Auto-updated 2026-12-06 13:40 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
 <!--FOOTER:END-->
