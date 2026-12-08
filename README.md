@@ -10,7 +10,7 @@ ML from first principles · open-source contributor
 </div>
 
 <!--SUMMARY:START-->
-Correctness work in scientific and ML infrastructure: data I/O and numerics in C++, failure handling in ML pipeline backends, and property tests that catch silent errors. **14 merged upstream PRs** across 6 projects, plus **14 issues filed** upstream.
+Correctness work in scientific and ML infrastructure: data I/O and numerics in C++, failure handling in ML pipeline backends, and property tests that catch silent errors. **14 merged upstream PRs** across 6 projects, plus **15 issues filed** upstream.
 <!--SUMMARY:END-->
 
 I learn machine learning by building it: an autograd engine, a GPT, its optimizers and its inference tricks, each measured on a laptop CPU. Upstream, I fix bugs in CERN's ROOT, Kubeflow and the sktime ecosystem, each starting from a test that fails before the fix.
@@ -53,6 +53,7 @@ Live snapshot of open pull requests in upstream repos (auto-refreshed).
 ## Issues filed
 
 <!--ISSUES:START-->
+- [kubeflow/pipelines#16272](https://github.com/kubeflow/pipelines/issues/16272) — chore(testing): cover lost write responses and replay through the runtime client
 - [kubeflow/pipelines#16114](https://github.com/kubeflow/pipelines/issues/16114) — feat(backend): add runtime API disruption tests for the runtime client (restart, hang, cancel)
 - [sktime/skpro#1297](https://github.com/sktime/skpro/issues/1297) — [ENH] add a var vs sample consistency check to `TestAllDistributions`
 - [kubeflow/pipelines#16111](https://github.com/kubeflow/pipelines/issues/16111) — bug(backend): run creation closes the MLflow parent run while its Workflow is still running
@@ -62,7 +63,6 @@ Live snapshot of open pull requests in upstream repos (auto-refreshed).
 - [kubeflow/pipelines#15997](https://github.com/kubeflow/pipelines/issues/15997) — bug(sdk): nested ParallelFor over a dict field of an input or task-output loop fails to compile with dsl.If inside
 - [kubeflow/pipelines#15989](https://github.com/kubeflow/pipelines/issues/15989) — bug(backend): converge a CANCELING run whose Workflow termination was never applied
 - [YoppaV/instagram-mcp#3](https://github.com/YoppaV/instagram-mcp/issues/3) — `get_saved_collections` returns `[]`: collections connection moved under `data.viewer`
-- [sktime/skpro#1239](https://github.com/sktime/skpro/issues/1239) — [ENH] add a mean vs sample-mean consistency check to TestAllDistributions
 <!--ISSUES:END-->
 
 ## Projects
@@ -88,5 +88,5 @@ Python · NumPy · PyTorch · C++ · Go · JavaScript · Kubernetes · pytest ·
 ---
 
 <!--FOOTER:START-->
-<sub>Auto-updated 2026-12-06 13:40 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
+<sub>Auto-updated 2026-12-08 16:52 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
 <!--FOOTER:END-->
