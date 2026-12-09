@@ -40,7 +40,7 @@ Live snapshot of open pull requests in upstream repos (auto-refreshed).
 <!--OPENPRS:START-->
 - [sktime/sktime#12109](https://github.com/sktime/sktime/pull/12109) — [ENH] golden output tests for `TiRex2Forecaster`
 - [sktime/sktime-mcp#599](https://github.com/sktime/sktime-mcp/pull/599) — fix: resolve file:// URIs with a drive letter on Windows
-- [kubeflow/pipelines#16136](https://github.com/kubeflow/pipelines/pull/16136) — fix(backend): leave plugin parents open when a created run is not stored. Fixes #16111
+- [kubeflow/pipelines#16136](https://github.com/kubeflow/pipelines/pull/16136) — fix(backend): keep plugin parents open until a lost run's outcome is known. Fixes #16111
 - [sktime/skpro#1298](https://github.com/sktime/skpro/pull/1298) — [ENH] var vs sample consistency test in `TestAllDistributions`
 - [sktime/skpro#1296](https://github.com/sktime/skpro/pull/1296) — [BUG] `energy` is infinite where the mean is not finite
 - [sktime/skpro#1280](https://github.com/sktime/skpro/pull/1280) — [ENH] energy vs sample consistency test in `TestAllDistributions`
@@ -87,5 +87,5 @@ Python · NumPy · PyTorch · C++ · Go · JavaScript · Kubernetes · pytest ·
 ---
 
 <!--FOOTER:START-->
-<sub>Auto-updated 2026-12-09 02:44 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
+<sub>Auto-updated 2026-12-09 16:58 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
 <!--FOOTER:END-->
