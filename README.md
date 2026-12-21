@@ -20,7 +20,7 @@ I learn machine learning by building it: an autograd engine, a GPT, its optimize
 <!--UPSTREAM:START-->
 | Project | PRs | Focus |
 | --- | --- | --- |
-| [Kubeflow Pipelines](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Akubeflow/pipelines) | 8 merged | Backend reliability: retry budgets for runtime RPCs, replay-safe artifact writes, run cancellation and MLflow sync.<br><sub>Latest: <a href="https://github.com/kubeflow/pipelines/pull/16136">#16136</a> — fix(backend): keep plugin parents open until a lost run's outcome is known. Fixes #16111</sub> |
+| [Kubeflow Pipelines](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Akubeflow/pipelines) | 8 merged · 1 open | Backend reliability: retry budgets for runtime RPCs, replay-safe artifact writes, run cancellation and MLflow sync.<br><sub>Latest: <a href="https://github.com/kubeflow/pipelines/pull/16136">#16136</a> — fix(backend): keep plugin parents open until a lost run's outcome is known. Fixes #16111</sub> |
 | [ROOT (CERN)](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Aroot-project/root) | 3 merged · 1 open | I/O correctness in TTree and RNTuple, and integer arithmetic in TMath.<br><sub>Latest: <a href="https://github.com/root-project/root/pull/24183">#24183</a> — [tree] Use the counter of the same object for variable-size arrays</sub> |
 | [Mher-DeLight/cpersist](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3AMher-DeLight/cpersist) | 2 merged | Save-file format and API design in a C++ persistence library.<br><sub>Latest: <a href="https://github.com/Mher-DeLight/cpersist/pull/10">#10</a> — Add magic header to save files</sub> |
 | [kubeflow/internal-acls](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Akubeflow/internal-acls) | 1 merged | Membership request for kr1xh<br><sub>Latest: <a href="https://github.com/kubeflow/internal-acls/pull/994">#994</a> — Membership request for kr1xh</sub> |
@@ -38,6 +38,7 @@ I learn machine learning by building it: an autograd engine, a GPT, its optimize
 Live snapshot of open pull requests in upstream repos (auto-refreshed).
 
 <!--OPENPRS:START-->
+- [kubeflow/pipelines#16683](https://github.com/kubeflow/pipelines/pull/16683) — fix(backend): retry the plugin parent of an adopted recurring run at its terminal report
 - [root-project/root#24608](https://github.com/root-project/root/pull/24608) — [ntuple] Import leaf count arrays inside leaf lists
 - [sktime/skpro#1298](https://github.com/sktime/skpro/pull/1298) — [ENH] var vs sample consistency test in `TestAllDistributions`
 - [sktime/skpro#1296](https://github.com/sktime/skpro/pull/1296) — [BUG] `energy` is infinite where the mean is not finite
@@ -85,5 +86,5 @@ Python · NumPy · PyTorch · C++ · Go · JavaScript · Kubernetes · pytest ·
 ---
 
 <!--FOOTER:START-->
-<sub>Auto-updated 2026-12-16 21:49 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
+<sub>Auto-updated 2026-12-21 15:44 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
 <!--FOOTER:END-->
