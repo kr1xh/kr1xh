@@ -1,4 +1,7 @@
+import tempfile
 import unittest
+from pathlib import Path
+from unittest import mock
 
 from scripts import update_readme as u
 
@@ -53,6 +56,21 @@ class Summary(unittest.TestCase):
         self.assertIn("**2 merged upstream PRs**", text)
         self.assertIn("2 projects", text)
         self.assertIn("**3 issues filed**", text)
+
+
+class Hidden(unittest.TestCase):
+    def test_hidden_repos_are_not_in_the_profile(self):
+        calls = iter([[pr("a/b", 1, "t"), pr("Rekin226/Agronaut", 2, "t")], [], [pr("Mher-DeLight/cpersist", 3, "t")]])
+        with mock.patch.object(u, "search", lambda *a, **k: next(calls)), \
+                mock.patch.object(u, "README", Path(tempfile.mkdtemp()) / "README.md"):
+            u.README.write_text("".join(f"<!--{n}:START--><!--{n}:END-->" for n in
+                                        ("SUMMARY", "UPSTREAM", "OPENPRS", "ISSUES", "FOOTER")), encoding="utf-8")
+            u.main()
+            text = u.README.read_text(encoding="utf-8")
+        self.assertIn("a/b", text)
+        self.assertNotIn("Agronaut", text)
+        self.assertNotIn("cpersist", text)
+        self.assertIn("**1 merged upstream PRs**", text)
 
 
 if __name__ == "__main__":

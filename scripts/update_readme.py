@@ -32,9 +32,9 @@ FOCUS = {
     "sktime/skpro": "Property tests that check every distribution's moments against its own samples.",
     "sktime/skbase": "A tag and config cache that handed out shared mutable values.",
     "shap/shap": "Polars input for dependence plots through narwhals.",
-    "Mher-DeLight/cpersist": "Save-file format and API design in a C++ persistence library.",
-    "Rekin226/Agronaut": "A headless CLI for the design and optimisation engine.",
 }
+# repos kept off the profile on purpose
+HIDDEN = {"Mher-DeLight/cpersist", "Rekin226/Agronaut"}
 
 
 def search(query: str, token: str | None) -> list:
@@ -105,9 +105,12 @@ def summary(merged: list, issues: list) -> str:
 
 def main() -> bool:
     token = os.environ.get("GITHUB_TOKEN")
-    merged = search(f"author:{USER} type:pr is:merged -user:{USER}", token)
-    opened = search(f"author:{USER} type:pr is:open -user:{USER}", token)
-    issues = search(f"author:{USER} type:issue -user:{USER}", token)
+    def shown(items: list) -> list:
+        return [i for i in items if repo_of(i) not in HIDDEN]
+
+    merged = shown(search(f"author:{USER} type:pr is:merged -user:{USER}", token))
+    opened = shown(search(f"author:{USER} type:pr is:open -user:{USER}", token))
+    issues = shown(search(f"author:{USER} type:issue -user:{USER}", token))
     old = README.read_text(encoding="utf-8")
     new = old
     new = replace_section(new, "SUMMARY", summary(merged, issues))
