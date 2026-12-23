@@ -10,7 +10,7 @@ ML from first principles · open-source contributor
 </div>
 
 <!--SUMMARY:START-->
-Correctness work in scientific and ML infrastructure: data I/O and numerics in C++, failure handling in ML pipeline backends, and property tests that catch silent errors. **15 merged upstream PRs** across 6 projects, plus **16 issues filed** upstream.
+Correctness work in scientific and ML infrastructure: data I/O and numerics in C++, failure handling in ML pipeline backends, and property tests that catch silent errors. **15 merged upstream PRs** across 6 projects, plus **18 issues filed** upstream.
 <!--SUMMARY:END-->
 
 I learn machine learning by building it: an autograd engine, a GPT, its optimizers and its inference tricks, each measured on a laptop CPU. Upstream, I fix bugs in CERN's ROOT, Kubeflow and the sktime ecosystem, each starting from a test that fails before the fix.
@@ -50,6 +50,8 @@ Live snapshot of open pull requests in upstream repos (auto-refreshed).
 ## Issues filed
 
 <!--ISSUES:START-->
+- [kubeflow/pipelines#16735](https://github.com/kubeflow/pipelines/issues/16735) — fix(backend): do not end the plugin parent of a run that was retried while its terminal report was in flight
+- [kubeflow/pipelines#16732](https://github.com/kubeflow/pipelines/issues/16732) — feat(backend): store the recovered MLflow plugin output on the run row before ending the parent
 - [kubeflow/pipelines#16360](https://github.com/kubeflow/pipelines/issues/16360) — bug(backend): the MLflow parent of an adopted recurring run stays open when MLflow is down during adoption
 - [kubeflow/pipelines#16272](https://github.com/kubeflow/pipelines/issues/16272) — chore(testing): cover lost write responses and replay through the runtime client
 - [kubeflow/pipelines#16114](https://github.com/kubeflow/pipelines/issues/16114) — feat(backend): add runtime API disruption tests for the runtime client (restart, hang, cancel)
@@ -58,8 +60,6 @@ Live snapshot of open pull requests in upstream repos (auto-refreshed).
 - [sktime/skpro#1291](https://github.com/sktime/skpro/issues/1291) — [BUG] `energy` of `Alpha`, `Cauchy`, `HalfCauchy` and `Levy` is finite and random although it is infinite, so `CRPS` is wrong and can be negative
 - [kubeflow/pipelines#16107](https://github.com/kubeflow/pipelines/issues/16107) — feat(backend): deduplicate repeated CreateArtifact deliveries by operation_id
 - [sktime/skpro#1274](https://github.com/sktime/skpro/issues/1274) — [ENH] add an energy vs sample consistency check to TestAllDistributions
-- [kubeflow/pipelines#15997](https://github.com/kubeflow/pipelines/issues/15997) — bug(sdk): nested ParallelFor over a dict field of an input or task-output loop fails to compile with dsl.If inside
-- [kubeflow/pipelines#15989](https://github.com/kubeflow/pipelines/issues/15989) — bug(backend): converge a CANCELING run whose Workflow termination was never applied
 <!--ISSUES:END-->
 
 ## Projects
@@ -85,5 +85,5 @@ Python · NumPy · PyTorch · C++ · Go · JavaScript · Kubernetes · pytest ·
 ---
 
 <!--FOOTER:START-->
-<sub>Auto-updated 2026-12-22 19:27 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
+<sub>Auto-updated 2026-12-23 12:20 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
 <!--FOOTER:END-->
