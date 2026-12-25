@@ -10,7 +10,7 @@ ML from first principles · open-source contributor
 </div>
 
 <!--SUMMARY:START-->
-Correctness work in scientific and ML infrastructure: data I/O and numerics in C++, failure handling in ML pipeline backends, and property tests that catch silent errors. **15 merged upstream PRs** across 6 projects, plus **18 issues filed** upstream.
+Correctness work in scientific and ML infrastructure: data I/O and numerics in C++, failure handling in ML pipeline backends, and property tests that catch silent errors. **15 merged upstream PRs** across 6 projects, plus **19 issues filed** upstream.
 <!--SUMMARY:END-->
 
 I learn machine learning by building it: an autograd engine, a GPT, its optimizers and its inference tricks, each measured on a laptop CPU. Upstream, I fix bugs in CERN's ROOT, Kubeflow and the sktime ecosystem, each starting from a test that fails before the fix.
@@ -27,6 +27,7 @@ I learn machine learning by building it: an autograd engine, a GPT, its optimize
 | [sktime/sktime](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Asktime/sktime) | 1 merged | [ENH] golden output tests for `TiRex2Forecaster`<br><sub>Latest: <a href="https://github.com/sktime/sktime/pull/12109">#12109</a> — [ENH] golden output tests for `TiRex2Forecaster`</sub> |
 | [sktime/sktime-mcp](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Asktime/sktime-mcp) | 1 merged | fix: resolve file:// URIs with a drive letter on Windows<br><sub>Latest: <a href="https://github.com/sktime/sktime-mcp/pull/599">#599</a> — fix: resolve file:// URIs with a drive letter on Windows</sub> |
 | [sktime / skpro](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Asktime/skpro) | 4 open | Property tests that check every distribution's moments against its own samples.<br><sub>Open: <a href="https://github.com/sktime/skpro/pull/1298">#1298</a> — [ENH] var vs sample consistency test in `TestAllDistributions`</sub> |
+| [psychias/EvalSpec](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Apsychias/EvalSpec) | 1 open | Add the sample record the duplicate-entry tests expect<br><sub>Open: <a href="https://github.com/psychias/EvalSpec/pull/1">#1</a> — Add the sample record the duplicate-entry tests expect</sub> |
 | [SHAP](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Ashap/shap) | 1 open | Polars input for dependence plots through narwhals.<br><sub>Open: <a href="https://github.com/shap/shap/pull/5302">#5302</a> — ENH: Migrate dependence plots to narwhals for Polars input</sub> |
 | [sktime / skbase](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Asktime/skbase) | 1 open | A tag and config cache that handed out shared mutable values.<br><sub>Open: <a href="https://github.com/sktime/skbase/pull/623">#623</a> — [BUG] return copies of mutable tag and config values from the class flag cache</sub> |
 <!--UPSTREAM:END-->
@@ -36,6 +37,7 @@ I learn machine learning by building it: an autograd engine, a GPT, its optimize
 Live snapshot of open pull requests in upstream repos (auto-refreshed).
 
 <!--OPENPRS:START-->
+- [psychias/EvalSpec#1](https://github.com/psychias/EvalSpec/pull/1) — Add the sample record the duplicate-entry tests expect
 - [kubeflow/pipelines#16724](https://github.com/kubeflow/pipelines/pull/16724) — test(backend): cover lost write responses and replay through the runtime client
 - [kubeflow/pipelines#16683](https://github.com/kubeflow/pipelines/pull/16683) — fix(backend): retry the plugin parent of an adopted recurring run at its terminal report
 - [root-project/root#24608](https://github.com/root-project/root/pull/24608) — [ntuple] Import leaf count arrays inside leaf lists
@@ -50,6 +52,7 @@ Live snapshot of open pull requests in upstream repos (auto-refreshed).
 ## Issues filed
 
 <!--ISSUES:START-->
+- [psychias/EvalSpec#2](https://github.com/psychias/EvalSpec/issues/2) — Appendix A7: do the OLv2 gap medians use displayed or raw scores?
 - [kubeflow/pipelines#16736](https://github.com/kubeflow/pipelines/issues/16736) — chore(testing): run the artifact replay tests on MySQL and PostgreSQL
 - [kubeflow/pipelines#16735](https://github.com/kubeflow/pipelines/issues/16735) — bug(backend): do not end the plugin parent of a run that was retried while its terminal report was in flight
 - [kubeflow/pipelines#16732](https://github.com/kubeflow/pipelines/issues/16732) — feat(backend): store the recovered MLflow plugin output on the run row before ending the parent
@@ -59,7 +62,6 @@ Live snapshot of open pull requests in upstream repos (auto-refreshed).
 - [sktime/skpro#1297](https://github.com/sktime/skpro/issues/1297) — [ENH] add a var vs sample consistency check to `TestAllDistributions`
 - [kubeflow/pipelines#16111](https://github.com/kubeflow/pipelines/issues/16111) — bug(backend): run creation closes the MLflow parent run while its Workflow is still running
 - [sktime/skpro#1291](https://github.com/sktime/skpro/issues/1291) — [BUG] `energy` of `Alpha`, `Cauchy`, `HalfCauchy` and `Levy` is finite and random although it is infinite, so `CRPS` is wrong and can be negative
-- [kubeflow/pipelines#16107](https://github.com/kubeflow/pipelines/issues/16107) — feat(backend): deduplicate repeated CreateArtifact deliveries by operation_id
 <!--ISSUES:END-->
 
 ## Projects
@@ -85,5 +87,5 @@ Python · NumPy · PyTorch · C++ · Go · JavaScript · Kubernetes · pytest ·
 ---
 
 <!--FOOTER:START-->
-<sub>Auto-updated 2026-12-24 02:44 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
+<sub>Auto-updated 2026-12-25 17:50 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
 <!--FOOTER:END-->
