@@ -30,6 +30,7 @@ I learn machine learning by building it: an autograd engine, a GPT, its optimize
 | [psychias/EvalSpec](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Apsychias/EvalSpec) | 1 open | Add the sample record the duplicate-entry tests expect<br><sub>Open: <a href="https://github.com/psychias/EvalSpec/pull/1">#1</a> — Add the sample record the duplicate-entry tests expect</sub> |
 | [SHAP](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Ashap/shap) | 1 open | Polars input for dependence plots through narwhals.<br><sub>Open: <a href="https://github.com/shap/shap/pull/5302">#5302</a> — ENH: Migrate dependence plots to narwhals for Polars input</sub> |
 | [sktime / skbase](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Asktime/skbase) | 1 open | A tag and config cache that handed out shared mutable values.<br><sub>Open: <a href="https://github.com/sktime/skbase/pull/623">#623</a> — [BUG] return copies of mutable tag and config values from the class flag cache</sub> |
+| [vgvassilev/clad](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Avgvassilev/clad) | 1 open | Make reverse adjoint updates atomic where OpenMP chunks overlap<br><sub>Open: <a href="https://github.com/vgvassilev/clad/pull/2693">#2693</a> — Make reverse adjoint updates atomic where OpenMP chunks overlap</sub> |
 <!--UPSTREAM:END-->
 
 ## Open PRs
@@ -37,6 +38,7 @@ I learn machine learning by building it: an autograd engine, a GPT, its optimize
 Live snapshot of open pull requests in upstream repos (auto-refreshed).
 
 <!--OPENPRS:START-->
+- [vgvassilev/clad#2693](https://github.com/vgvassilev/clad/pull/2693) — Make reverse adjoint updates atomic where OpenMP chunks overlap
 - [psychias/EvalSpec#1](https://github.com/psychias/EvalSpec/pull/1) — Add the sample record the duplicate-entry tests expect
 - [kubeflow/pipelines#16724](https://github.com/kubeflow/pipelines/pull/16724) — test(backend): cover lost write responses and replay through the runtime client
 - [kubeflow/pipelines#16683](https://github.com/kubeflow/pipelines/pull/16683) — fix(backend): retry the plugin parent of an adopted recurring run at its terminal report
@@ -87,5 +89,5 @@ Python · NumPy · PyTorch · C++ · Go · JavaScript · Kubernetes · pytest ·
 ---
 
 <!--FOOTER:START-->
-<sub>Auto-updated 2026-12-26 16:30 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
+<sub>Auto-updated 2026-12-26 20:57 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
 <!--FOOTER:END-->
