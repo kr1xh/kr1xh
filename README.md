@@ -10,7 +10,7 @@ ML from first principles · open-source contributor
 </div>
 
 <!--SUMMARY:START-->
-Correctness work in scientific and ML infrastructure: data I/O and numerics in C++, failure handling in ML pipeline backends, and property tests that catch silent errors. **15 merged upstream PRs** across 6 projects, plus **20 issues filed** upstream.
+Correctness work in scientific and ML infrastructure: data I/O and numerics in C++, failure handling in ML pipeline backends, and property tests that catch silent errors. **15 merged upstream PRs** across 6 projects, plus **21 issues filed** upstream.
 <!--SUMMARY:END-->
 
 I learn machine learning by building it: an autograd engine, a GPT, its optimizers and its inference tricks, each measured on a laptop CPU. Upstream, I fix bugs in CERN's ROOT, Kubeflow and the sktime ecosystem, each starting from a test that fails before the fix.
@@ -27,10 +27,10 @@ I learn machine learning by building it: an autograd engine, a GPT, its optimize
 | [sktime/sktime](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Asktime/sktime) | 1 merged | [ENH] golden output tests for `TiRex2Forecaster`<br><sub>Latest: <a href="https://github.com/sktime/sktime/pull/12109">#12109</a> — [ENH] golden output tests for `TiRex2Forecaster`</sub> |
 | [sktime/sktime-mcp](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Asktime/sktime-mcp) | 1 merged | fix: resolve file:// URIs with a drive letter on Windows<br><sub>Latest: <a href="https://github.com/sktime/sktime-mcp/pull/599">#599</a> — fix: resolve file:// URIs with a drive letter on Windows</sub> |
 | [sktime / skpro](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Asktime/skpro) | 4 open | Property tests that check every distribution's moments against its own samples.<br><sub>Open: <a href="https://github.com/sktime/skpro/pull/1298">#1298</a> — [ENH] var vs sample consistency test in `TestAllDistributions`</sub> |
+| [vgvassilev/clad](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Avgvassilev/clad) | 2 open | Pop the condition of a ?: index after the adjoint that reads it. · Make reverse adjoint updates atomic where OpenMP chunks overlap<br><sub>Open: <a href="https://github.com/vgvassilev/clad/pull/2696">#2696</a> — Pop the condition of a ?: index after the adjoint that reads it.</sub> |
 | [psychias/EvalSpec](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Apsychias/EvalSpec) | 1 open | Add the sample record the duplicate-entry tests expect<br><sub>Open: <a href="https://github.com/psychias/EvalSpec/pull/1">#1</a> — Add the sample record the duplicate-entry tests expect</sub> |
 | [SHAP](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Ashap/shap) | 1 open | Polars input for dependence plots through narwhals.<br><sub>Open: <a href="https://github.com/shap/shap/pull/5302">#5302</a> — ENH: Migrate dependence plots to narwhals for Polars input</sub> |
 | [sktime / skbase](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Asktime/skbase) | 1 open | A tag and config cache that handed out shared mutable values.<br><sub>Open: <a href="https://github.com/sktime/skbase/pull/623">#623</a> — [BUG] return copies of mutable tag and config values from the class flag cache</sub> |
-| [vgvassilev/clad](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Avgvassilev/clad) | 1 open | Make reverse adjoint updates atomic where OpenMP chunks overlap<br><sub>Open: <a href="https://github.com/vgvassilev/clad/pull/2693">#2693</a> — Make reverse adjoint updates atomic where OpenMP chunks overlap</sub> |
 <!--UPSTREAM:END-->
 
 ## Open PRs
@@ -38,6 +38,7 @@ I learn machine learning by building it: an autograd engine, a GPT, its optimize
 Live snapshot of open pull requests in upstream repos (auto-refreshed).
 
 <!--OPENPRS:START-->
+- [vgvassilev/clad#2696](https://github.com/vgvassilev/clad/pull/2696) — Pop the condition of a ?: index after the adjoint that reads it.
 - [vgvassilev/clad#2693](https://github.com/vgvassilev/clad/pull/2693) — Make reverse adjoint updates atomic where OpenMP chunks overlap
 - [psychias/EvalSpec#1](https://github.com/psychias/EvalSpec/pull/1) — Add the sample record the duplicate-entry tests expect
 - [kubeflow/pipelines#16724](https://github.com/kubeflow/pipelines/pull/16724) — test(backend): cover lost write responses and replay through the runtime client
@@ -54,6 +55,7 @@ Live snapshot of open pull requests in upstream repos (auto-refreshed).
 ## Issues filed
 
 <!--ISSUES:START-->
+- [vgvassilev/clad#2695](https://github.com/vgvassilev/clad/issues/2695) — Reverse mode pops the condition of `x[c ? a : b]` in a loop before the adjoint uses it
 - [IAAR-Shanghai/xVerify#13](https://github.com/IAAR-Shanghai/xVerify/issues/13) — README local-mode example passes url instead of path, and local mode reloads the model for every sample
 - [psychias/EvalSpec#2](https://github.com/psychias/EvalSpec/issues/2) — Appendix A7: do the OLv2 gap medians use displayed or raw scores?
 - [kubeflow/pipelines#16736](https://github.com/kubeflow/pipelines/issues/16736) — chore(testing): run the artifact replay tests on MySQL and PostgreSQL
@@ -63,7 +65,6 @@ Live snapshot of open pull requests in upstream repos (auto-refreshed).
 - [kubeflow/pipelines#16272](https://github.com/kubeflow/pipelines/issues/16272) — chore(testing): cover lost write responses and replay through the runtime client
 - [kubeflow/pipelines#16114](https://github.com/kubeflow/pipelines/issues/16114) — feat(backend): add runtime API disruption tests for the runtime client (restart, hang, cancel)
 - [sktime/skpro#1297](https://github.com/sktime/skpro/issues/1297) — [ENH] add a var vs sample consistency check to `TestAllDistributions`
-- [kubeflow/pipelines#16111](https://github.com/kubeflow/pipelines/issues/16111) — bug(backend): run creation closes the MLflow parent run while its Workflow is still running
 <!--ISSUES:END-->
 
 ## Projects
@@ -89,5 +90,5 @@ Python · NumPy · PyTorch · C++ · Go · JavaScript · Kubernetes · pytest ·
 ---
 
 <!--FOOTER:START-->
-<sub>Auto-updated 2026-12-26 20:57 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
+<sub>Auto-updated 2026-12-27 15:27 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
 <!--FOOTER:END-->
