@@ -10,7 +10,7 @@ ML from first principles · open-source contributor
 </div>
 
 <!--SUMMARY:START-->
-Correctness work in scientific and ML infrastructure: data I/O and numerics in C++, failure handling in ML pipeline backends, and property tests that catch silent errors. **15 merged upstream PRs** across 6 projects, plus **21 issues filed** upstream.
+Correctness work in scientific and ML infrastructure: data I/O and numerics in C++, failure handling in ML pipeline backends, and property tests that catch silent errors. **15 merged upstream PRs** across 6 projects, plus **22 issues filed** upstream.
 <!--SUMMARY:END-->
 
 I learn machine learning by building it: an autograd engine, a GPT, its optimizers and its inference tricks, each measured on a laptop CPU. Upstream, I fix bugs in CERN's ROOT, Kubeflow and the sktime ecosystem, each starting from a test that fails before the fix.
@@ -55,6 +55,7 @@ Live snapshot of open pull requests in upstream repos (auto-refreshed).
 ## Issues filed
 
 <!--ISSUES:START-->
+- [compiler-research/cppjit#219](https://github.com/compiler-research/cppjit/issues/219) — np.array() on a std::vector<char> crashes in VectorArray
 - [vgvassilev/clad#2695](https://github.com/vgvassilev/clad/issues/2695) — Reverse mode pops the condition of `x[c ? a : b]` in a loop before the adjoint uses it
 - [IAAR-Shanghai/xVerify#13](https://github.com/IAAR-Shanghai/xVerify/issues/13) — README local-mode example passes url instead of path, and local mode reloads the model for every sample
 - [psychias/EvalSpec#2](https://github.com/psychias/EvalSpec/issues/2) — Appendix A7: do the OLv2 gap medians use displayed or raw scores?
@@ -64,7 +65,6 @@ Live snapshot of open pull requests in upstream repos (auto-refreshed).
 - [kubeflow/pipelines#16360](https://github.com/kubeflow/pipelines/issues/16360) — bug(backend): the MLflow parent of an adopted recurring run stays open when MLflow is down during adoption
 - [kubeflow/pipelines#16272](https://github.com/kubeflow/pipelines/issues/16272) — chore(testing): cover lost write responses and replay through the runtime client
 - [kubeflow/pipelines#16114](https://github.com/kubeflow/pipelines/issues/16114) — feat(backend): add runtime API disruption tests for the runtime client (restart, hang, cancel)
-- [sktime/skpro#1297](https://github.com/sktime/skpro/issues/1297) — [ENH] add a var vs sample consistency check to `TestAllDistributions`
 <!--ISSUES:END-->
 
 ## Projects
@@ -90,5 +90,5 @@ Python · NumPy · PyTorch · C++ · Go · JavaScript · Kubernetes · pytest ·
 ---
 
 <!--FOOTER:START-->
-<sub>Auto-updated 2026-12-27 15:27 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
+<sub>Auto-updated 2026-12-27 20:45 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
 <!--FOOTER:END-->
