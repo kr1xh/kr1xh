@@ -28,6 +28,7 @@ I learn machine learning by building it: an autograd engine, a GPT, its optimize
 | [sktime/sktime-mcp](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Asktime/sktime-mcp) | 1 merged | fix: resolve file:// URIs with a drive letter on Windows<br><sub>Latest: <a href="https://github.com/sktime/sktime-mcp/pull/599">#599</a> — fix: resolve file:// URIs with a drive letter on Windows</sub> |
 | [sktime / skpro](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Asktime/skpro) | 4 open | Property tests that check every distribution's moments against its own samples.<br><sub>Open: <a href="https://github.com/sktime/skpro/pull/1298">#1298</a> — [ENH] var vs sample consistency test in `TestAllDistributions`</sub> |
 | [vgvassilev/clad](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Avgvassilev/clad) | 2 open | Pop the condition of a ?: index after the adjoint that reads it. · Make reverse adjoint updates atomic where OpenMP chunks overlap<br><sub>Open: <a href="https://github.com/vgvassilev/clad/pull/2696">#2696</a> — Pop the condition of a ?: index after the adjoint that reads it.</sub> |
+| [compiler-research/cppjit](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Acompiler-research/cppjit) | 1 open | [cpyrt] Don't call a null __array__ in VectorArray<br><sub>Open: <a href="https://github.com/compiler-research/cppjit/pull/221">#221</a> — [cpyrt] Don't call a null __array__ in VectorArray</sub> |
 | [psychias/EvalSpec](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Apsychias/EvalSpec) | 1 open | Add the sample record the duplicate-entry tests expect<br><sub>Open: <a href="https://github.com/psychias/EvalSpec/pull/1">#1</a> — Add the sample record the duplicate-entry tests expect</sub> |
 | [SHAP](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Ashap/shap) | 1 open | Polars input for dependence plots through narwhals.<br><sub>Open: <a href="https://github.com/shap/shap/pull/5302">#5302</a> — ENH: Migrate dependence plots to narwhals for Polars input</sub> |
 | [sktime / skbase](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Asktime/skbase) | 1 open | A tag and config cache that handed out shared mutable values.<br><sub>Open: <a href="https://github.com/sktime/skbase/pull/623">#623</a> — [BUG] return copies of mutable tag and config values from the class flag cache</sub> |
@@ -38,6 +39,7 @@ I learn machine learning by building it: an autograd engine, a GPT, its optimize
 Live snapshot of open pull requests in upstream repos (auto-refreshed).
 
 <!--OPENPRS:START-->
+- [compiler-research/cppjit#221](https://github.com/compiler-research/cppjit/pull/221) — [cpyrt] Don't call a null __array__ in VectorArray
 - [vgvassilev/clad#2696](https://github.com/vgvassilev/clad/pull/2696) — Pop the condition of a ?: index after the adjoint that reads it.
 - [vgvassilev/clad#2693](https://github.com/vgvassilev/clad/pull/2693) — Make reverse adjoint updates atomic where OpenMP chunks overlap
 - [psychias/EvalSpec#1](https://github.com/psychias/EvalSpec/pull/1) — Add the sample record the duplicate-entry tests expect
@@ -90,5 +92,5 @@ Python · NumPy · PyTorch · C++ · Go · JavaScript · Kubernetes · pytest ·
 ---
 
 <!--FOOTER:START-->
-<sub>Auto-updated 2026-12-27 20:45 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
+<sub>Auto-updated 2026-12-28 20:53 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
 <!--FOOTER:END-->
