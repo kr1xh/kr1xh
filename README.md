@@ -10,7 +10,7 @@ ML from first principles · open-source contributor
 </div>
 
 <!--SUMMARY:START-->
-Correctness work in scientific and ML infrastructure: data I/O and numerics in C++, failure handling in ML pipeline backends, and property tests that catch silent errors. **15 merged upstream PRs** across 6 projects, plus **22 issues filed** upstream.
+Correctness work in scientific and ML infrastructure: data I/O and numerics in C++, failure handling in ML pipeline backends, and property tests that catch silent errors. **16 merged upstream PRs** across 6 projects, plus **22 issues filed** upstream.
 <!--SUMMARY:END-->
 
 I learn machine learning by building it: an autograd engine, a GPT, its optimizers and its inference tricks, each measured on a laptop CPU. Upstream, I fix bugs in CERN's ROOT, Kubeflow and the sktime ecosystem, each starting from a test that fails before the fix.
@@ -20,7 +20,7 @@ I learn machine learning by building it: an autograd engine, a GPT, its optimize
 <!--UPSTREAM:START-->
 | Project | PRs | Focus |
 | --- | --- | --- |
-| [Kubeflow Pipelines](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Akubeflow/pipelines) | 8 merged · 2 open | Backend reliability: retry budgets for runtime RPCs, replay-safe artifact writes, run cancellation and MLflow sync.<br><sub>Latest: <a href="https://github.com/kubeflow/pipelines/pull/16136">#16136</a> — fix(backend): keep plugin parents open until a lost run's outcome is known. Fixes #16111</sub> |
+| [Kubeflow Pipelines](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Akubeflow/pipelines) | 9 merged · 1 open | Backend reliability: retry budgets for runtime RPCs, replay-safe artifact writes, run cancellation and MLflow sync.<br><sub>Latest: <a href="https://github.com/kubeflow/pipelines/pull/16724">#16724</a> — test(backend): cover lost write responses and replay through the runtime client</sub> |
 | [ROOT (CERN)](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Aroot-project/root) | 3 merged · 1 open | I/O correctness in TTree and RNTuple, and integer arithmetic in TMath.<br><sub>Latest: <a href="https://github.com/root-project/root/pull/24183">#24183</a> — [tree] Use the counter of the same object for variable-size arrays</sub> |
 | [kubeflow/internal-acls](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Akubeflow/internal-acls) | 1 merged | Membership request for kr1xh<br><sub>Latest: <a href="https://github.com/kubeflow/internal-acls/pull/994">#994</a> — Membership request for kr1xh</sub> |
 | [Kubeflow Notebooks](https://github.com/search?type=pullrequests&q=author%3Akr1xh%20type%3Apr%20repo%3Akubeflow/notebooks) | 1 merged | Reconciliation guards in the Workspace controller's state derivation.<br><sub>Latest: <a href="https://github.com/kubeflow/notebooks/pull/1380">#1380</a> — fix: add reconciliation guards to Workspace state derivation</sub> |
@@ -43,7 +43,6 @@ Live snapshot of open pull requests in upstream repos (auto-refreshed).
 - [vgvassilev/clad#2696](https://github.com/vgvassilev/clad/pull/2696) — Pop the condition of a ?: index after the adjoint that reads it.
 - [vgvassilev/clad#2693](https://github.com/vgvassilev/clad/pull/2693) — Make reverse adjoint updates atomic where OpenMP chunks overlap
 - [psychias/EvalSpec#1](https://github.com/psychias/EvalSpec/pull/1) — Add the sample record the duplicate-entry tests expect
-- [kubeflow/pipelines#16724](https://github.com/kubeflow/pipelines/pull/16724) — test(backend): cover lost write responses and replay through the runtime client
 - [kubeflow/pipelines#16683](https://github.com/kubeflow/pipelines/pull/16683) — fix(backend): retry the plugin parent of an adopted recurring run at its terminal report
 - [root-project/root#24608](https://github.com/root-project/root/pull/24608) — [ntuple] Import leaf count arrays inside leaf lists
 - [sktime/skpro#1298](https://github.com/sktime/skpro/pull/1298) — [ENH] var vs sample consistency test in `TestAllDistributions`
@@ -92,5 +91,5 @@ Python · NumPy · PyTorch · C++ · Go · JavaScript · Kubernetes · pytest ·
 ---
 
 <!--FOOTER:START-->
-<sub>Auto-updated 2026-12-28 20:53 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
+<sub>Auto-updated 2026-12-29 20:50 UTC · <a href=".github/workflows/readme.yml">workflow</a></sub>
 <!--FOOTER:END-->
